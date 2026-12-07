@@ -29,12 +29,12 @@ export function HeroSection() {
           id="hero-heading"
           className="animate-fade-up mt-6 max-w-4xl font-serif text-5xl leading-[1.02] text-balance [animation-delay:150ms] sm:text-6xl lg:text-7xl"
         >
-          <span className="block">Find Your Place.</span>
-          <span className="block text-beige">Discover Your Possibilities.</span>
+<span className="block">Your Next Address</span>
+            <span className="block text-beige">Starts Here.</span>
         </h1>
         <p className="animate-fade-up mt-8 max-w-xl text-base leading-relaxed text-ivory/85 [animation-delay:300ms] sm:text-lg">
-          Explore our curated selection of under-construction and ready-to-move-in homes across Mumbai. Discover
-          residential and commercial property opportunities with a transparent, customer-first experience.
+Discover exceptional homes and investment opportunities across Mumbai. Explore properties that match your
+            lifestyle, aspirations, and future plans.
         </p>
         <div className="animate-fade-up mt-10 flex flex-col gap-3 [animation-delay:450ms] sm:flex-row">
           <Link href="/properties" className={cn(siteButtonVariants({ tone: 'light' }), 'px-8 py-3.5')}>
