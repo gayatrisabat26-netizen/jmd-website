@@ -12,8 +12,9 @@ export function ReelEmbed({ reelId, title, className }: ReelEmbedProps) {
       src={`https://www.instagram.com/reel/${reelId}/embed/`}
       title={title}
       loading="lazy"
+      scrolling="no"
       allow="encrypted-media; picture-in-picture"
-      className={cn('w-full rounded-2xl border border-line bg-white', className)}
+      className={cn('w-full overflow-hidden rounded-2xl border border-line bg-white', className)}
     />
   )
 }
