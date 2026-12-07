@@ -13,8 +13,9 @@ export function ReelGrid({ reels }: ReelGridProps) {
             src={`https://www.instagram.com/reel/${reel.id}/embed/`}
             title={`Instagram reel: ${reel.area}`}
             loading="lazy"
+            scrolling="no"
             allow="encrypted-media; picture-in-picture"
-            className="aspect-[9/16] w-full rounded-2xl border border-line bg-white"
+            className="aspect-[9/16] w-full overflow-hidden rounded-2xl border border-line bg-white"
           />
           <p className="mt-3 text-sm text-charcoal/75">{reel.area}</p>
         </li>
