@@ -43,8 +43,8 @@ export default function HomePage() {
       />
       <HeroSection />
       <ZeroBrokerageHighlight />
-      <AboutPreviewSection />
       <FeaturedPropertiesSection />
+      <AboutPreviewSection />
       <PropertyCategoriesSection />
       <WhyChooseSection />
       <ServicesSection />
