@@ -22,7 +22,7 @@ export function HeroSection() {
       <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-charcoal/85 to-transparent" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 pt-40 pb-24 lg:px-8 lg:pb-28">
-        <p className="animate-fade-up text-xs font-medium uppercase tracking-[0.3em] text-beige sm:text-sm">
+        <p className="animate-fade-up font-serif text-base italic tracking-wide text-beige sm:text-lg">
           Under-Construction &amp; Ready-To-Move-In Homes | Mumbai
         </p>
         <h1
